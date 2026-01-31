@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashura Store</title>
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #0f2027, #0a1218 70%);
+  color: white;
+  padding: 20px;
+}
+
+/* HEADER IMAGE (TIDAK ZOOM) */
+.header-img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: contain; /* supaya gambar full terlihat */
+  background: black;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(128, 128, 128, 1);
+  margin-bottom: 10px;
+}
+
+/* WELCOME TEXT NEON */
+.welcome {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 15px 0 25px;
+  color: #white;
+  text-shadow:
+    0 0 5px #black,
+    0 0 10px #black,
+    0 0 20px #black;
+  letter-spacing: 2px;
+}
+
+/* SEARCH MODERN */
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.search-box input {
+  width: 75%;
+  padding: 12px 18px;
+  border-radius: 30px;
+  border: 1px solid rgba(0, 0, 0, 1);
+  background: rgba(255,255,255,0.05);
+  color: white;
+  outline: none;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 1);
+}
+
+/* GRID PRODUK */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.04);
+  border-radius: 18px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 1);
+  overflow: hidden;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(0, 0, 0, 1);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(128, 128, 128, 1);
+}
+
+/* GAMBAR PRODUK FULL */
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain; /* tampilkan full gambar */
+  background: #0c151c;
+  padding: 10px;
+}
+
+/* CONTENT */
+.card-content {
+  padding: 15px;
+  flex: 1;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #black;
+  text-shadow: 0 0 6px black;
+}
+
+.price {
+  color: #white;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.desc {
+  font-size: 13px;
+  color: #bbb;
+  margin-bottom: 12px;
+}
+
+button {
+  background: linear-gradient(135deg, #black, black);
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(128, 128, 128, 1);
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(128, 128, 128, 1);
+}
+</style>
+</head>
+<body>
+
+<img src="https://img2.pixhost.to/images/5419/690149454_bimxyz.jpg" class="header-img">
+<div class="welcome">WELCOME TO ASHURATZY STORE</div>
+
+<div class="search-box">
+  <input type="text" id="searchInput" placeholder="Cari produk favoritmu..." onkeyup="searchProduct()">
+</div>
+
+<div class="product-grid">
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/686/686589.png">
+    <div class="card-content">
+      <h3 id="barang">Jasa Top Up Game</h3>
+      <div class="price">Rp <span id="nominal">20.000</span></div>
+      <div class="desc">Top up cepat, aman, dan terpercaya.</div>
+      <button onclick="beliSekarang()">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png">
+    <div class="card-content">
+      <h3 id="barang">Jasa Suntik Sosmed</h3>
+      <div class="price">Rp <span id="nominal">15.000</span></div>
+      <div class="desc">Tambah followers, likes, dan views instan.</div>
+      <button onclick="beliSekarang()">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png">
+    <div class="card-content">
+      <h3 id="barang">Panel Pterodactyl</h3>
+      <div class="price">Rp <span id="nominal">10.000</span></div>
+      <div class="desc">Hosting bot stabil dan online 24 jam.</div>
+      <button onclick="beliSekarang()">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png">
+    <div class="card-content">
+      <h3 id="barang">Script Bot WhatsApp</h3>
+      <div class="price">Rp <span id="nominal">25.000</span></div>
+      <div class="desc">Bot fitur lengkap, anti delay, free update.</div>
+      <button onclick="beliSekarang()">Buy Now</button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function getTanggal() {
+  return new Date().toLocaleDateString("id-ID", {
+    day: "numeric",
+    month: "long",
+    year: "numeric"
+  });
+}
+
+function beliSekarang() {
+  let barang = document.getElementById("barang").innerText;
+  let nominal = document.getElementById("nominal").innerText;
+  let tanggal = getTanggal();
+
+  let pesan = `Dear Ashura👋
+I wanna buy...
+
+📦 Barang : ${barang}
+💸 Nominal : ${nominal}
+📆 Date : ${tanggal}
+
+Terimakasih 🙏`;
+
+  window.open("https://wa.me/6287790537377?text=" + encodeURIComponent(pesan), "_blank");
+}
+
+function searchProduct() {
+  let input = document.getElementById("searchInput").value.toLowerCase();
+  let cards = document.querySelectorAll(".card");
+
+  cards.forEach(card => {
+    let title = card.querySelector("h3").innerText.toLowerCase();
+    card.style.display = title.includes(input) ? "block" : "none";
+  });
+}
+</script>
+
+</body>
+</html>
