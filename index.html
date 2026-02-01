@@ -19,28 +19,28 @@ body {
 .header-img {
   width: 100%;
   max-height: 200px;
-  object-fit: contain; /* supaya gambar full terlihat */
+  object-fit: contain;
   background: black;
   border-radius: 15px;
   box-shadow: 0 0 25px rgba(128, 128, 128, 1);
   margin-bottom: 10px;
 }
 
-/* WELCOME TEXT NEON */
+/* WELCOME TEXT */
 .welcome {
   text-align: center;
   font-size: 28px;
   font-weight: bold;
   margin: 15px 0 25px;
-  color: #white;
+  color: white;
   text-shadow:
-    0 0 5px #black,
-    0 0 10px #black,
-    0 0 20px #black;
+    0 0 5px black,
+    0 0 10px black,
+    0 0 20px black;
   letter-spacing: 2px;
 }
 
-/* SEARCH MODERN */
+/* SEARCH */
 .search-box {
   display: flex;
   justify-content: center;
@@ -86,7 +86,7 @@ body {
 .card img {
   width: 100%;
   height: 140px;
-  object-fit: contain; /* tampilkan full gambar */
+  object-fit: contain;
   background: #0c151c;
   padding: 10px;
 }
@@ -100,12 +100,12 @@ body {
 .card h3 {
   font-size: 16px;
   margin-bottom: 6px;
-  color: #black;
+  color: white;
   text-shadow: 0 0 6px black;
 }
 
 .price {
-  color: #white;
+  color: white;
   font-weight: bold;
   margin-bottom: 6px;
 }
@@ -117,11 +117,11 @@ body {
 }
 
 button {
-  background: linear-gradient(135deg, #black, black);
+  background: linear-gradient(135deg, #222, #000);
   border: none;
   padding: 10px;
   border-radius: 10px;
-  color: black;
+  color: white;
   font-weight: bold;
   cursor: pointer;
   transition: 0.3s;
@@ -146,42 +146,132 @@ button:hover {
 <div class="product-grid">
 
   <div class="card">
-    <img src="https://cdn-icons-png.flaticon.com/512/686/686589.png">
+    <img src="https://ashuratzy.github.io/vanesa/dark-anime-pfp-aesthetic.webp">
     <div class="card-content">
-      <h3 id="barang">Jasa Top Up Game</h3>
-      <div class="price">Rp <span id="nominal">20.000</span></div>
-      <div class="desc">Top up cepat, aman, dan terpercaya.</div>
-      <button onclick="beliSekarang()">Buy Now</button>
+      <h3>APK VANDETAZ TRIAL 5 HARI</h3>
+      <div class="price">Rp <span>5.000</span></div>
+      <div class="desc">Keuntungan : Bisa bug siapapun, bisa open jasa bug, diajarin cara pakainya</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
     </div>
   </div>
 
   <div class="card">
-    <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png">
+    <img src="https://ashuratzy.github.io/vanesa/dark-anime-pfp-aesthetic.webp">
     <div class="card-content">
-      <h3 id="barang">Jasa Suntik Sosmed</h3>
-      <div class="price">Rp <span id="nominal">15.000</span></div>
-      <div class="desc">Tambah followers, likes, dan views instan.</div>
-      <button onclick="beliSekarang()">Buy Now</button>
+      <h3>APK VANDETAZ TRIAL 1 BULAN</h3>
+      <div class="price">Rp <span>20.000</span></div>
+      <div class="desc">Keuntungan : Bisa bug siapapun, bisa open jasa bug, diajarin cara pakainya</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
     </div>
   </div>
 
   <div class="card">
-    <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png">
+    <img src="https://ashuratzy.github.io/vanesa/dark-anime-pfp-aesthetic.webp">
     <div class="card-content">
-      <h3 id="barang">Panel Pterodactyl</h3>
-      <div class="price">Rp <span id="nominal">10.000</span></div>
-      <div class="desc">Hosting bot stabil dan online 24 jam.</div>
-      <button onclick="beliSekarang()">Buy Now</button>
+      <h3>APK VANDETAZ PERMANEN</h3>
+      <div class="price">Rp <span>25.000</span></div>
+      <div class="desc">Keuntungan : Bisa bug siapapun, bisa open jasa bug, diajarin cara pakainya, full update</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://ashuratzy.github.io/vanesa/dark-anime-pfp-aesthetic.webp">
+    <div class="card-content">
+      <h3>RESSELER APK VANDETAZ PERMANEN</h3>
+      <div class="price">Rp <span>30.000</span></div>
+      <div class="desc">Keuntungan : Bisa bug siapapun, bisa open jasa bug, bisa jual apk vandetaz role member, diajarin cara pakainya, full update</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://ashuratzy.github.io/vanesa/dark-anime-pfp-aesthetic.webp">
+    <div class="card-content">
+      <h3>PATHNER APK VANDETAZ PERMANEN</h3>
+      <div class="price">Rp <span>35.000</span></div>
+      <div class="desc">Keuntungan : Bisa bug siapapun, bisa open jasa bug, bisa jual apk vandetaz role member dan resseler, diajarin cara pakainya, full update</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
     </div>
   </div>
 
   <div class="card">
     <img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png">
     <div class="card-content">
-      <h3 id="barang">Script Bot WhatsApp</h3>
-      <div class="price">Rp <span id="nominal">25.000</span></div>
-      <div class="desc">Bot fitur lengkap, anti delay, free update.</div>
-      <button onclick="beliSekarang()">Buy Now</button>
+      <h3>PANEL PTERODACTALY 1GB</h3>
+      <div class="price">Rp <span>2.000</span></div>
+      <div class="desc">Hosting bot stabil dan online 24 jam, privat server</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
+    </div>
+  </div>
+  
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png">
+    <div class="card-content">
+      <h3>PANEL PTERODACTALY 2GB</h3>
+      <div class="price">Rp <span>3.000</span></div>
+      <div class="desc">Hosting bot stabil dan online 24 jam, privat server</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png">
+    <div class="card-content">
+      <h3>PANEL PTERODACTALY 3GB</h3>
+      <div class="price">Rp <span>4.000</span></div>
+      <div class="desc">Hosting bot stabil dan online 24 jam, privat server</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
+    </div>
+  </div>
+  
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png">
+    <div class="card-content">
+      <h3>PANEL PTERODACTALY 4GB</h3>
+      <div class="price">Rp <span>5.000</span></div>
+      <div class="desc">Hosting bot stabil dan online 24 jam, privat server</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png">
+    <div class="card-content">
+      <h3>PANEL PTERODACTALY 5GB</h3>
+      <div class="price">Rp <span>6.000</span></div>
+      <div class="desc">Hosting bot stabil dan online 24 jam, privat server</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png">
+    <div class="card-content">
+      <h3>PANEL PTERODACTALY 6GB</h3>
+      <div class="price">Rp <span>7.000</span></div>
+      <div class="desc">Hosting bot stabil dan online 24 jam, privat server</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png">
+    <div class="card-content">
+      <h3>PANEL PTERODACTALY 7GB</h3>
+      <div class="price">Rp <span>8.000</span></div>
+      <div class="desc">Hosting bot stabil dan online 24 jam, privat server</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png">
+    <div class="card-content">
+      <h3>PANEL PTERODACTALY UNLMITED</h3>
+      <div class="price">Rp <span>12.000</span></div>
+      <div class="desc">Hosting bot stabil dan online 24 jam, privat server</div>
+      <button onclick="beliSekarang(this)">Buy Now</button>
     </div>
   </div>
 
@@ -196,12 +286,15 @@ function getTanggal() {
   });
 }
 
-function beliSekarang() {
-  let barang = document.getElementById("barang").innerText;
-  let nominal = document.getElementById("nominal").innerText;
-  let tanggal = getTanggal();
+function beliSekarang(btn) {
+  const card = btn.closest(".card");
 
-  let pesan = `Dear Ashura👋
+  const barang  = card.querySelector("h3").innerText;
+  const nominal = card.querySelector(".price span").innerText;
+  const tanggal = getTanggal();
+
+  const pesan =
+`Dear Ashura 👋
 I wanna buy...
 
 📦 Barang : ${barang}
@@ -210,7 +303,11 @@ I wanna buy...
 
 Terimakasih 🙏`;
 
-  window.open("https://wa.me/6287790537377?text=" + encodeURIComponent(pesan), "_blank");
+  const url =
+    "https://api.whatsapp.com/send?phone=6287790537377&text=" +
+    encodeURIComponent(pesan);
+
+  window.open(url, "_blank");
 }
 
 function searchProduct() {
@@ -219,10 +316,10 @@ function searchProduct() {
 
   cards.forEach(card => {
     let title = card.querySelector("h3").innerText.toLowerCase();
-    card.style.display = title.includes(input) ? "block" : "none";
+    card.style.display = title.includes(input) ? "" : "none";
   });
 }
 </script>
 
 </body>
-</html>
+    </html
